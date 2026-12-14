@@ -6,6 +6,11 @@ A digital watch face for Wear OS 4+ (Galaxy Watch 4/5/6 and other watches with A
 - A split line that rises one step per hour (24 steps); colors swap daily and digit sizes swap every hour
 - Ambient mode support
 
+<p>
+  <img src="docs/screenshot-1.jpg" width="260" alt="Flux Face, graphite theme">
+  <img src="docs/screenshot-2.jpg" width="260" alt="Flux Face, green theme">
+</p>
+
 ## Build and install
 
 1. Open this folder in Android Studio and wait for Gradle sync.
