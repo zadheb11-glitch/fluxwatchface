@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="watch_face_name">Flux Face</string>
+    <string name="theme_name">Colors</string>
+    <string name="theme_blue_lime">Blue / Lime</string>
+    <string name="theme_orange_sky">Orange / Sky</string>
+    <string name="theme_pink_cyan">Pink / Cyan</string>
+    <string name="theme_red_dark">Red / Graphite</string>
+    <string name="theme_green_navy">Green / Navy</string>
+    <string name="theme_purple_yellow">Purple / Yellow</string>
+    <string name="theme_graphite_black">Graphite / Black</string>
+    <string name="theme_olive_green">Olive / Green</string>
+</resources>
